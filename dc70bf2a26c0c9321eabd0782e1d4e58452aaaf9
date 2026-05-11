@@ -1,0 +1,13 @@
+---
+{
+  "attestations": [],
+  "base_commit_sha": "initial",
+  "branch": "main",
+  "commit_sha": "dc70bf2a26c0c9321eabd0782e1d4e58452aaaf9",
+  "commit_time": "2026-05-11T11:16:51+05:30",
+  "commit_type": "direct_commit",
+  "git_ai_version": "1.4.3",
+  "prompts": {},
+  "repo": "ssh://git@github.com/KrishnaSindhur/terraform-ephemeral.git",
+  "schema_version": "authorship/3.0.0"
+}
